@@ -1,0 +1,14 @@
+body{
+     background-image: url("back.jpg");
+     background-color: rgb(98, 181, 226);
+}
+.venkat{
+    color:rgb(231, 28, 153);
+    text-align: center;
+}
+.venk{
+    color: rgb(151, 10, 31);
+    background-color: rgb(15, 1, 2);
+    text-align: right;
+
+}
